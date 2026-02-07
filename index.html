@@ -1,1 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Pour Éléonore ❤️</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff6b81, #ffb6c1);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  max-width: 420px;
+}
+button {
+  padding: 12px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 10px;
+}
+.start { background:#ff4d6d; color:white; }
+.yes { background:#2ed573; color:white; }
+.no { background:#ff4757; color:white; position:relative; }
+</style>
+</head>
 
+<body>
+
+<div class="card">
+  <div id="s1">
+    <h2>Un message pour toi Éléonore ❤️</h2>
+    <button class="start" onclick="go()">Clique ici 💌</button>
+  </div>
+
+  <div id="s2" style="display:none;">
+    <h1>Éléonore,<br>veux-tu être la Valentine de Youcef ? 💘</h1>
+    <button class="yes" onclick="yes()">OUI 😍</button>
+    <button class="no" onmouseover="run()">NON 😅</button>
+  </div>
+
+  <div id="s3" style="display:none;">
+    <h1>Je t’aime Éléonore ❤️</h1>
+    <p>— Youcef</p>
+  </div>
+</div>
+
+<script>
+function go(){ s1.style.display="none"; s2.style.display="block"; }
+function yes(){ s2.style.display="none"; s3.style.display="block"; }
+function run(){
+  const b=document.querySelector(".no");
+  b.style.left=Math.random()*250+"px";
+  b.style.top=Math.random()*150+"px";
+}
+</script>
+
+</body>
+</html> 
